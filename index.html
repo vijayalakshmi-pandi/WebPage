@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+    .logo{
+        background-color: rgb(207, 168, 207);
+        border: solid 2px;
+        display:flex;
+        height:80px;
+        justify-content: space-between;
+        align-items: center;
+    }
+    .logo2{
+        width:100px;
+        height: 70px;
+        margin-left:200px;
+
+    }
+    .Icecream1{
+        display: flex;
+        justify-content: center;
+        flex-direction:column;
+        align-items: center;
+        text-align: center;
+        gap: 20px;
+        color:oklch(94.878% 0.00581 307.752);
+        background: url(./p2.jpg) no-repeat;
+        background-size: cover;
+        height:550px;
+        font-size: x-large;
+        transform: 0.3s;
+    }
+    
+    .Icecream1:hover{
+        transform:scale(1.08)
+    }
+     
+    button{
+        background-color: rgb(233, 91, 233);
+        border-radius: 20px;
+        width: 90px;
+        height:30px;
+    }
+    
+    h1{
+        text-align: center;
+        color: rgb(179, 40, 104);
+    }
+    h3{
+        text-align: center;
+    }
+    .Mask{
+        display:flex;
+        flex-wrap: wrap;
+        text-align: center;
+        gap:100px;
+        margin-left: 20px;
+    }
+    .First{
+        background: white;
+        border-radius: 20px;
+        transform: transform 0.3s;
+    }
+    .First img{
+        border-radius: 20px;
+    }
+    .First img:hover{
+        transform:scale(1.08) ;
+    }
+    img{
+        height: 200px; 
+        width:250px;
+    }
+    .products{
+        display: flex;
+        flex-wrap: wrap;
+        padding:20px;
+        gap:75px;
+    }
+    .pro{
+        background: white;
+        width: 230px;
+        padding: 15px;
+        border-radius:20px;
+        text-align: center;
+
+    }
+    .pro img{
+        border-radius: 20px;
+        transition: transform 0.3s;
+    }
+    .pro img:hover{
+        transform:scale(1.08) ;
+
+    }
+    .Offers1{
+        display: flex;
+        flex-wrap: wrap;
+        gap:75px;
+        padding:20px;
+        justify-content:centre;
+    }
+    .card{
+        background: white;
+        width: 230px;
+        padding: 15px;
+        border-radius:20px;
+        text-align: center;
+    }
+
+    .card img{
+        width:100%;
+        border-radius:20px;
+        transition: transform 0.3s;
+    }
+    .card img:hover{
+        transform:scale(1.08);
+    }
+    
+    .Fresh{
+        display: flex;
+        background: white;
+        flex-wrap: wrap;
+        gap:75px;
+        padding:20px;
+        border-radius: 20px;
+    }
+    .Fresh h1{
+        color: black;
+    }
+    .second{
+        flex-grow: 3;
+        flex-basis: 25px;
+        width: 100%;
+        border-radius:20px;
+        border: solid 2px;
+        height:180px;
+        margin-left:25px;
+        margin-right:25px ;
+        text-align: center;
+
+    }
+    .a{
+        text-align: center;
+    }
+    .contact{
+        margin-left:100px;
+        padding-top:12px;
+
+    }
+    .input{
+        padding:12px;
+        margin-bottom:18px;
+        border-radius: 8px;
+    }
+    
+    .contact button{
+        width: 180px;
+        gap: 75px;
+    }
+    .visit{
+        margin-left: 150px;
+    }
+    .visit img{
+        width:25px;
+        height: 25px;
+    }
+    .whole{
+        display:flex;
+        justify-content: center;
+        gap:40px;
+    }
+    .world{
+        background-color: rgb(207, 168, 207);
+        border: solid 2px;
+        display:flex;
+        height:70px;
+        justify-content: space-between;
+        align-items: center;
+        border-radius: 10px;
+    }
+
+
+</style>
+<body>
+<nav>
+    <div class="logo">
+            <img class="logo2" src="./logo.jpeg">
+            <h1>Rainbow Mobiles</h1>
+            <p><a href="Home">Home</a></p>
+            <P><a href="Products">Products</a></p>
+            <p><a href="Offers">Offers</a></p>
+            <p><a href="Know More">Know More</a></p>
+    </div>
+</nav>
+<div class="Icecream1">
+        <h1><b>Delight in Every Mobiles!</b></h1>
+        <h1>Welcome to Rainbow world,your trusted destination for the latest smartphones,gadgets,and accessories.</h2>
+        <button>Order Now</button>
+</div>
+    <h1>Our Popular Mobiles</h1>
+<section id="Home">
+    <div class="Mask">
+    <div class="First" >
+        <img src="./iphone.jpeg" >
+        <h2>Apple iphone 11</h2>
+    </div>
+    <div class="First">
+        <img src="./vivo.jpeg" >
+        <h2>Vivo Y19e</h2>
+    </div class-="card">
+    <div class="First">
+        <img src="./oppo.jpeg">
+        <h2>Oppo F92 Pro</h2>
+    </div>
+    <div class="First">
+        <img src="./nokia.jpeg" >
+        <h2>Nokia G42 5G</h2>
+    </div>
+    </div>
+</section>
+    <h1 >Our Popular Products</h1>
+    <h3><center>Explore our wide range of products-from classic favorites to seasonal specials</center></h3>
+<section id="Products">
+<div class="products">
+    <div class="pro">
+        <img src="./oneplus" width="250px" height="200px">
+        <h2>Oneplus Nord 5G</h2>
+        <p>OxygenOS based on Android™ 10</p>
+        <p>$12,599</p>
+        <button>Order Now</button>
+    </div>
+    <div class="pro">
+        <img src="./readme" width="250px" height="200px">
+        <h2>Redmi A4 5G</h2>
+        <p>Buy the latest Mi smartphones by Xiaomi at best price in India</p>
+        <p>$10,999</p>
+        <button>Order Now</button>
+    </div>
+    <div class="pro">
+        <img src="./motorola">
+        <h2>Motorola G45</h2>
+        <p>best flip phones, and top flagship Motorola device</p>
+        <p>$12,599</p>
+        <button>Order Now</button>
+    </div>
+    <div class="pro">
+        <img src="./samsung">
+        <h2>Samsung Galaxy</h2>
+        <p> high resolution camera, powerful processor</p>
+        <p>$15,099</p>
+        <button>Order Now</button>
+    </div>
+</div>
+</section>
+    
+<h1>Special Offers & Discounts</h1>
+<h3>Grab top mobiles deals today! Limteded time only</h3>
+<section id="Offers">
+<div class="Offers1">
+    <div class="card"> 
+        <img src="./apple" width="250" height="200">
+        <h2>Apple iPhone 40 Pro</h2>
+        <p>Buy 3 scoops and get 1 free! perfect for sharing with loved ones</p>
+        <button>Claim Offer</button>
+    </div> 
+    <div class="card">
+        <img src="./readme">
+        <h2>RealMe 40 5G</h2>
+        <p>Order one product and get another scoop free!</p>
+        <button>Claim offer</button>
+    </div>
+    <div class="card">
+        <img src="./lava" height="150">
+        <h2>Lava Bold N1</h2>
+        <p>Special price on our best-selling Lava Bold N1 mobile</p>
+        <button>Claim offer</button>
+    </div>
+    <div class="card">
+        <img src="./oppo a3">
+        <h2>Oppo A3 x</h2>
+        <p>Every Monday get a free every order!</p>
+        <button>Claim offer</button>
+    </div>
+</div>
+</section>
+
+<section id="Know More">
+    <h1>About Us</h1>
+    <h3 class="a">Welcome to Rainbow world,your trusted destination for the latest smartphones,gadgets,and accessories.</h3>
+<div class="Fresh">
+    <div class="second">
+        <h1><font color="brown">Top Brands</font></h1>
+        <p>We offer top brands like <b>Samsung,Apple,Vivo,Oppo,Realme</b>and more_all at the best prices</p>
+    </div>
+    <div class="second">
+        <h1><font color="brown">Choose Us</font></h1>
+        <p>100% Genuine Products</p>
+        <p>Best & Affordable Pricing</p>
+        <p>EMI & Exchange Options Available</p>
+    </div>
+    <div class="second">
+        <h1><font color="brown">Customer Love</font></h1>
+        <p>To become the most trusted mobile store by offering quality,value and excellent service to every customer.</p>
+    </div>
+</div>
+
+
+    <h1>Contact Us</h1>
+    <h3>We had love to hear from you! Send us your quenes,feedback, or just say hello</h3>
+<div class="whole">
+    <div class="contact">
+        <input class="input" type="text" value="Your Name"  size="50px">
+    </br>
+        <input class="input" type="text" value="Your Mail" size="50px" >
+    </br>
+        <input class="input" type="text" value="Your Message"  size="50px">
+    </br>
+        <button>send Message</button>
+    </div>
+    <div class="visit">
+        <h1 >Visit Us</h1>
+        <p><img src="./logo.jpeg" height="15px">Rainbow World</p>
+        <p><img src="./location.png">2/39,kamuthi,Ramnad</p>
+        <p><img src="./phone.jpeg" height="15px">6344442561</p>
+        <p><img src="./mail.png">rainbowworld@gmail.com</p>
+    </div>
+</div>    
+    <div class="world">
+        <p><center>2025 Rainbow mobiles-Collect your dream mobiles</center></p>
+
+    </div>
+
+
+</section>
+</body>
+</html>
+</body>
+</html>
