@@ -6,348 +6,362 @@
     <title>Rainbow Mobiles</title>
 
 <style>
-/* ----------------- NAVBAR ------------------- */
-.logo{
-    background-color: rgb(207, 168, 207);
-    border: solid 2px;
+
+/* ---------------- GLOBAL ---------------- */
+body{
+    margin:0;
+    font-family: Arial, Helvetica, sans-serif;
+    background:#f6f6f6;
+}
+h1{
+    text-align:center;
+    color:#b32868;
+}
+h3{
+    text-align:center;
+    margin-top:-10px;
+}
+
+/* ---------------- NAVBAR ---------------- */
+.navbar{
     display:flex;
-    height:80px;
     justify-content: space-between;
-    align-items: center;
-    padding: 0 40px;
+    align-items:center;
+    background:#d7b4e0;
+    padding:10px 40px;
+    border-bottom:2px solid purple;
 }
-.logo2{
-    width:100px;
-    height: 70px;
+.nav-left{
+    display:flex;
+    align-items:center;
+    gap:20px;
+}
+.nav-left img{
+    width:80px;
+    height:70px;
+    border-radius:10px;
+}
+.nav-links a{
+    margin:0 15px;
+    text-decoration:none;
+    color:black;
+    font-size:18px;
+    font-weight:bold;
+}
+.nav-links a:hover{
+    color:purple;
 }
 
-/* ----------------- HERO SECTION ------------------- */
-.Icecream1{
-    display: flex;
-    justify-content: center;
+/* ---------------- HERO SECTION ---------------- */
+.hero{
+    height:85vh;
+    background: url('./p2.jpg') center/cover no-repeat;
+    display:flex;
     flex-direction:column;
-    align-items: center;
-    text-align: center;
-    gap: 20px;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
     color:white;
-    background: url('./p2.jpg') no-repeat center;
-    background-size: cover;
-    height:550px;
-    font-size: x-large;
-    transition: 0.3s;
+    padding:20px;
 }
-.Icecream1:hover{
-    transform:scale(1.08)
+.hero button{
+    margin-top:20px;
+    padding:10px 20px;
+    background:#e45ae4;
+    border:none;
+    color:white;
+    border-radius:20px;
+    cursor:pointer;
+    font-size:17px;
+}
+.hero button:hover{
+    transform:scale(1.05);
 }
 
-button{
-    background-color: rgb(233, 91, 233);
-    border-radius: 20px;
-    width: 120px;
-    height:35px;
-    border: none;
+/* ---------------- POPULAR MOBILES ---------------- */
+.popular{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:40px;
+    padding:20px;
+}
+.card1{
+    background:white;
+    padding:15px;
+    border-radius:20px;
+    width:250px;
+    text-align:center;
+}
+.card1 img{
+    width:100%;
+    height:200px;
+    border-radius:20px;
+    transition:0.3s;
+}
+.card1 img:hover{
+    transform:scale(1.08);
+}
+
+/* ---------------- PRODUCTS ---------------- */
+.products{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:40px;
+    padding:20px;
+}
+.product{
+    background:white;
+    width:250px;
+    padding:15px;
+    border-radius:20px;
+    text-align:center;
+}
+.product img{
+    width:100%;
+    height:200px;
+    border-radius:20px;
+}
+.product button{
+    margin-top:10px;
+    padding:8px 15px;
+    background:#e45ae4;
+    border:none;
+    border-radius:20px;
+    cursor:pointer;
+    color:white;
+}
+.product button:hover{
+    transform:scale(1.05);
+}
+
+/* ---------------- OFFERS ---------------- */
+.offers{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:40px;
+    padding:20px;
+}
+.offer-card{
+    background:white;
+    width:250px;
+    text-align:center;
+    padding:15px;
+    border-radius:20px;
+}
+.offer-card img{
+    width:100%;
+    height:200px;
+    border-radius:20px;
+}
+
+/* ---------------- ABOUT ---------------- */
+.about-box{
+    background:white;
+    padding:20px;
+    border-radius:20px;
+    display:flex;
+    flex-wrap:wrap;
+    gap:20px;
+    justify-content:center;
+}
+.about-item{
+    width:260px;
+    padding:20px;
+    border:2px solid #b32868;
+    border-radius:20px;
+    text-align:center;
+}
+
+/* ---------------- CONTACT ---------------- */
+.contact-section{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    padding:20px;
+    gap:40px;
+}
+.contact input{
+    width:300px;
+    padding:12px;
+    margin-bottom:15px;
+    border:1px solid gray;
+    border-radius:8px;
+}
+.contact button{
+    width:150px;
+    padding:10px;
+    border:none;
+    border-radius:20px;
+    background:#e45ae4;
     color:white;
     cursor:pointer;
 }
-h1{
-    text-align: center;
-    color: rgb(179, 40, 104);
+.contact button:hover{
+    transform:scale(1.05);
 }
-h3{
-    text-align: center;
-}
-
-/* ---------------- POPULAR MOBILES ----------------- */
-.Mask{
-    display:flex;
-    flex-wrap: wrap;
-    text-align: center;
-    gap:50px;
-    justify-content: center;
-}
-.First{
-    background: white;
-    padding:15px;
-    border-radius: 20px;
-    transition: 0.3s;
-}
-.First img{
-    border-radius: 20px;
-    width:250px;
-    height:200px;
-}
-.First img:hover{
-    transform:scale(1.08);
-}
-
-/* ---------------- PRODUCTS ----------------- */
-.products{
-    display: flex;
-    flex-wrap: wrap;
-    padding:20px;
-    gap:50px;
-    justify-content: center;
-}
-.pro{
-    background: white;
-    width: 250px;
-    padding: 15px;
-    border-radius:20px;
-    text-align: center;
-}
-.pro img{
-    width:100%;
-    height:200px;
-    border-radius: 20px;
-    transition: transform 0.3s;
-}
-.pro img:hover{
-    transform:scale(1.08);
-}
-
-/* ---------------- OFFERS ----------------- */
-.Offers1{
-    display: flex;
-    flex-wrap: wrap;
-    gap:50px;
-    padding:20px;
-    justify-content:center;
-}
-.card{
-    background: white;
-    width: 250px;
-    padding: 15px;
-    border-radius:20px;
-    text-align: center;
-}
-.card img{
-    width:100%;
-    height:200px;
-    border-radius:20px;
-    transition: transform 0.3s;
-}
-.card img:hover{
-    transform:scale(1.08);
-}
-
-/* ---------------- ABOUT SECTION ----------------- */
-.Fresh{
-    display: flex;
-    background: white;
-    flex-wrap: wrap;
-    gap:20px;
-    padding:20px;
-    border-radius: 20px;
-    justify-content: center;
-}
-.second{
-    width: 300px;
-    border-radius:20px;
-    border: solid 2px;
-    height:180px;
-    padding: 10px;
-    text-align: center;
-}
-
-/* ---------------- CONTACT SECTION ----------------- */
-.whole{
-    display:flex;
-    justify-content: center;
-    gap:40px;
-}
-.contact{
-    padding-top:12px;
-}
-.input{
-    padding:12px;
-    margin-bottom:18px;
-    border-radius: 8px;
-    width: 300px;
-    border:1px solid gray;
-}
-
 .visit img{
-    width:25px;
-    height:25px;
-    
+    width:22px;
+    margin-right:10px;
+}
+.visit p{
+    font-size:18px;
 }
 
-/* ---------------- FOOTER ----------------- */
-.world{
+/* ---------------- FOOTER ---------------- */
+.footer{
+    background:#d7b4e0;
+    padding:20px;
+    text-align:center;
     margin-top:30px;
-    background-color: rgb(207, 168, 207);
-    border: solid 2px;
-    display:flex;
-    height:70px;
-    justify-content: center;
-    align-items: center;
-    border-radius: 10px;
+    border-top:2px solid purple;
+    font-weight:bold;
 }
-.visit{
-    margin-left: 30cap;
-}
+
 </style>
 
 </head>
 <body>
 
-<!-- ---------------- NAVBAR ---------------- -->
-<nav>
-    <div class="logo">
-        <img class="logo2" src="./logo.jpeg">
-        <h1>Rainbow Mobiles</h1>
-        <p><a href="#Home">Home</a></p>
-        <p><a href="#Products">Products</a></p>
-        <p><a href="#Offers">Offers</a></p>
-        <p><a href="#KnowMore">Know More</a></p>
+<!-- NAVBAR -->
+<div class="navbar">
+    <div class="nav-left">
+        <img src="./logo.jpeg">
+        <h2>Rainbow Mobiles</h2>
     </div>
-</nav>
 
-<!-- ---------------- HERO SECTION ---------------- -->
-<div class="Icecream1">
-    <h1><b>Delight in Every Mobile!</b></h1>
-    <h1>Welcome to Rainbow World — your trusted destination for smartphones & gadgets.</h1>
+    <div class="nav-links">
+        <a href="#Home">Home</a>
+        <a href="#Products">Products</a>
+        <a href="#Offers">Offers</a>
+        <a href="#About">About</a>
+        <a href="#Contact">Contact</a>
+    </div>
+</div>
+
+<!-- HERO -->
+<div class="hero" id="Home">
+    <h1>Delight in Every Mobile!</h1>
+    <h2>Your trusted destination for smartphones & gadgets.</h2>
     <button>Order Now</button>
 </div>
 
-<!-- ---------------- POPULAR MOBILES ---------------- -->
+<!-- POPULAR MOBILES -->
 <h1>Our Popular Mobiles</h1>
-<section id="Home">
-    <div class="Mask">
-        <div class="First">
-            <img src="./iphone.jpeg">
-            <h2>Apple iPhone 11</h2>
-        </div>
-        <div class="First">
-            <img src="./vivo.jpeg">
-            <h2>Vivo Y19e</h2>
-        </div>
-        <div class="First">
-            <img src="./oppo.jpeg">
-            <h2>Oppo F92 Pro</h2>
-        </div>
-        <div class="First">
-            <img src="./nokia.jpeg">
-            <h2>Nokia G42 5G</h2>
-        </div>
+<div class="popular">
+    <div class="card1">
+        <img src="./iphone.jpeg">
+        <h2>iPhone 11</h2>
     </div>
-</section>
+    <div class="card1">
+        <img src="./vivo.jpeg">
+        <h2>Vivo Y19e</h2>
+    </div>
+    <div class="card1">
+        <img src="./oppo.jpeg">
+        <h2>Oppo F92 Pro</h2>
+    </div>
+    <div class="card1">
+        <img src="./nokia.jpeg">
+        <h2>Nokia G42 5G</h2>
+    </div>
+</div>
 
-<!-- ---------------- PRODUCTS ---------------- -->
-<h1>Our Popular Products</h1>
+<!-- PRODUCTS -->
+<h1 id="Products">Our Popular Products</h1>
 <h3>Explore our wide range of smartphones</h3>
 
-<section id="Products">
 <div class="products">
-    <div class="pro">
-        <img src="./oneplus"><!-- Replace with exact filename -->
+    <div class="product">
+        <img src="./one1.webp">
         <h2>OnePlus Nord 5G</h2>
-        <p>OxygenOS based on Android™ 10</p>
-        <p>$12,599</p>
+        <p>₹12,599</p>
         <button>Order Now</button>
     </div>
 
-    <div class="pro">
+    <div class="product">
         <img src="./oppo.jpeg">
         <h2>Redmi A4 5G</h2>
-        <p>Latest Xiaomi smartphones at best prices</p>
-        <p>$10,999</p>
+        <p>₹10,999</p>
         <button>Order Now</button>
     </div>
 
-    <div class="pro">
-        <img src="./motorola">
+    <div class="product">
+        <img src="./moto2.webp">
         <h2>Motorola G45</h2>
-        <p>Best flip phones and flagship devices</p>
-        <p>$12,599</p>
+        <p>₹12,599</p>
         <button>Order Now</button>
     </div>
 
-    <div class="pro">
+    <div class="product">
         <img src="./sam1.webp">
         <h2>Samsung Galaxy</h2>
-        <p>High-resolution camera, powerful processor</p>
-        <p>$15,099</p>
+        <p>₹15,099</p>
         <button>Order Now</button>
     </div>
 </div>
-</section>
 
-<!-- ---------------- OFFERS ---------------- -->
-<h1>Special Offers & Discounts</h1>
-<h3>Grab top mobile deals today! Limited time only</h3>
+<!-- OFFERS -->
+<h1 id="Offers">Special Offers & Discounts</h1>
+<h3>Limited-time deals!</h3>
 
-<section id="Offers">
-<div class="Offers1">
-    <div class="card">
-        <img src="./apple">
-        <h2>Apple iPhone 14 Pro</h2>
-        <p>Special discount — limited stock!</p>
+<div class="offers">
+    <div class="offer-card">
+        <img src="./i p3.jpeg">
+        <h2>iPhone 14 Pro</h2>
         <button>Claim Offer</button>
     </div>
-    <div class="card">
-        <img src="./relame.jpg">
+    <div class="offer-card">
+        <img src="./real2.jpeg">
         <h2>Realme 40 5G</h2>
-        <p>Buy 1 get 1 accessory free</p>
         <button>Claim Offer</button>
     </div>
-    <div class="card">
+    <div class="offer-card">
         <img src="./lava1.jpg">
         <h2>Lava Bold N1</h2>
-        <p>Best-selling model with huge price drop</p>
         <button>Claim Offer</button>
     </div>
-    <div class="card">
+    <div class="offer-card">
         <img src="./opo1.jpg">
         <h2>Oppo A3X</h2>
-        <p>Monday special discount!</p>
         <button>Claim Offer</button>
     </div>
 </div>
-</section>
 
-<!-- ---------------- ABOUT ---------------- -->
-<section id="KnowMore">
-    <h1>About Us</h1>
-    <h3>Your trusted destination for smartphones</h3>
-
-<div class="Fresh">
-    <div class="second">
-        <h1><font color="brown">Top Brands</font></h1>
-        <p>We offer Samsung, Apple, Vivo, Oppo, Realme & more</p>
+<!-- ABOUT -->
+<h1 id="About">About Us</h1>
+<div class="about-box">
+    <div class="about-item">
+        <h2>Top Brands</h2>
+        <p>Samsung, Apple, Vivo, Oppo & more</p>
     </div>
-
-    <div class="second">
-        <h1><font color="brown">Why Choose Us</font></h1>
-        <p>100% Genuine Products</p>
+    <div class="about-item">
+        <h2>Why Choose Us</h2>
+        <p>Genuine Products</p>
         <p>Affordable Pricing</p>
-        <p>EMI & Exchange Options</p>
+        <p>Exchange & EMI</p>
     </div>
-
-    <div class="second">
-        <h1><font color="brown">Customer Love</font></h1>
-        <p>We aim to be the most trusted mobile store</p>
+    <div class="about-item">
+        <h2>Customer Trust</h2>
+        <p>We aim to be your trusted mobile store</p>
     </div>
 </div>
 
-<!-- ---------------- CONTACT ---------------- -->
-<h1>Contact Us</h1>
-<h3>Send your queries, feedback, or just say hello</h3>
+<!-- CONTACT -->
+<h1 id="Contact">Contact Us</h1>
 
-<div class="whole">
+<div class="contact-section">
     <div class="contact">
-        <input class="input" type="text" placeholder="Your Name">
-        <br>
-        <input class="input" type="text" placeholder="Your Email">
-        <br>
-
-        <input class="input" type="text" placeholder="Your Message">
-        <br>
+        <input type="text" placeholder="Your Name"><br>
+        <input type="text" placeholder="Your Email"><br>
+        <input type="text" placeholder="Your Message"><br>
         <button>Send Message</button>
     </div>
 
     <div class="visit">
-        <h1>Visit Us</h1>
+        <h2>Visit Us</h2>
         <p><img src="./logo.jpeg"> Rainbow World</p>
         <p><img src="./location.png"> 2/39, Kamuthi, Ramnad</p>
         <p><img src="./phone.jpeg"> 6344442561</p>
@@ -355,11 +369,10 @@ h3{
     </div>
 </div>
 
-<!-- ---------------- FOOTER ---------------- -->
-<div class="world">
-    <p>© 2025 Rainbow Mobiles — Collect Your Dream Mobiles</p>
+<!-- FOOTER -->
+<div class="footer">
+    © 2025 Rainbow Mobiles — Collect Your Dream Mobiles
 </div>
 
-</section>
 </body>
 </html>
